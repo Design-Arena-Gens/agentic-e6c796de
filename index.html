@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Items - Diseño Profesional</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Gestión de Items</h1>
+            <button class="btn-add" onclick="addNewItem()">+ Agregar Item</button>
+        </div>
+
+        <div class="items-wrapper">
+            <!-- Desktop Table View -->
+            <div class="items-table desktop-view">
+                <div class="items-header">
+                    <div class="col-num">#</div>
+                    <div class="col-desc">Descripción</div>
+                    <div class="col-qty">Cant.</div>
+                    <div class="col-price">Precio Unit.</div>
+                    <div class="col-disc">Desc. %</div>
+                    <div class="col-subtotal">Subtotal</div>
+                    <div class="col-actions"></div>
+                </div>
+
+                <div id="itemsContainer">
+                    <!-- Items will be added here -->
+                </div>
+            </div>
+
+            <!-- Mobile Card View -->
+            <div class="items-mobile mobile-view" id="itemsContainerMobile">
+                <!-- Mobile items will be added here -->
+            </div>
+        </div>
+
+        <div class="summary">
+            <div class="summary-row">
+                <span>Total Items:</span>
+                <span id="totalItems">0</span>
+            </div>
+            <div class="summary-row">
+                <span>Subtotal:</span>
+                <span id="subtotalAmount">$0.00</span>
+            </div>
+            <div class="summary-row total">
+                <span>Total:</span>
+                <span id="totalAmount">$0.00</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
